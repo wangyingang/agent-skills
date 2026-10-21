@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ubuntu VPS Hardening"
+  short_description: "安全加固 Ubuntu VPS 并防止 SSH 锁死"
+  default_prompt: "Use $ubuntu-harden-skill to harden this Ubuntu VPS; first confirm the administrator username and access recovery path."

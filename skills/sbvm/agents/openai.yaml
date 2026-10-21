@@ -1,0 +1,4 @@
+interface:
+  display_name: "sing-box version manager"
+  short_description: "Inspect, run, and switch sing-box with sbvm"
+  default_prompt: "Use $sbvm to inspect, install, direct-run, or switch sing-box releases safely."

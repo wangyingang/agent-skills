@@ -1,0 +1,4 @@
+interface:
+  display_name: "VideoCut"
+  short_description: "按 keyframe 剪切视频并同步 sidecar 字幕"
+  default_prompt: "Use $videocut to preview and cut a local video with keyframe alignment while keeping its sidecar subtitle synchronized."
