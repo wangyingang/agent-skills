@@ -11,7 +11,7 @@ Verify the command exists before using the skill:
 command -v sbvm
 ```
 
-Start with:
+For installation, PATH or connectivity issues, run:
 
 ```bash
 sbvm --json doctor
@@ -37,12 +37,7 @@ Use this command to inspect the current active version:
 sbvm --json current
 ```
 
-Use this safe read path for normal work:
-
-1. Run `sbvm --json doctor`.
-2. Run `sbvm --json ls-remote`.
-3. Run `sbvm --json ls`.
-4. Run `sbvm --json current`.
+For local versions use `sbvm --json ls` or `sbvm --json current`. Query `ls-remote` only for remote release information.
 
 Use this install and switch path when the user explicitly wants a version change:
 

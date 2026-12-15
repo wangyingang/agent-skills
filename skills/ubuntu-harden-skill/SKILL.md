@@ -18,7 +18,7 @@ Before any mutation, obtain and repeat back:
 - Intended public ports and applications. Keep all unneeded ports closed; do not install future applications speculatively.
 - Time zone and automatic-reboot policy. If automatic reboot is approved, schedule it during the user's stated maintenance window and defer while users are logged in.
 
-Present the planned changes and wait for approval before applying them. Keep the current privileged SSH session open until a new administrator connection and a post-reboot check both succeed.
+Present the planned changes and wait for approval before applying them. Keep the privileged SSH session open while verifying a separate administrator login before reboot. Confirm recovery access and reboot authorization. Reconnect after reboot and verify access before retiring any keys with explicit authorization.
 
 ## Scope and exclusions
 
@@ -97,7 +97,7 @@ Note that UFW `limit` uses a per-source-IP burst limit (normally 6 new connectio
 1. Provide an executable, read-only status command that reports pending upgrades, listeners, UFW, failed units, AppArmor, root filesystem use, and recent SSH authentication failures.
 2. Verify all intended SSH settings with `sshd -T`, all UFW rules for IPv4/IPv6, AppArmor state, sysctl runtime values, journald config, update timers, time zone, and disk state.
 3. Perform one controlled reboot. Reconnect using the new administrator key, then repeat the checks.
-4. Only after post-reboot success, remove obsolete root SSH authorized keys and any superseded administrator keys from the server. Archive old local private keys rather than deleting them unless the user explicitly requests deletion.
+4. Only with explicit authorization after post-reboot success, remove obsolete root SSH authorized keys and any superseded administrator keys from the server. Archive old local private keys rather than deleting them unless the user explicitly requests deletion.
 
 ## Completion report
 
